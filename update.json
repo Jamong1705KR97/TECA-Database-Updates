@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "enabled": true,
-  "version": "1.4.14-Beta",
-  "revision": 8,
-  "releaseId": "1.4.14-Beta#8",
   "channel": "beta",
-  "downloadUrl": "https://github.com/Jamong1705KR97/TECA-Database-Updates/releases/download/v1.4.14-Beta/TECA-Database-1.4.14-Beta.exe",
-  "sha256": "073e9dd7b495869efcfbe33f930077a0579a527fa806ece96c829b053f0c15e0",
-  "publishedAt": "2026-11-24",
+  "version": "1.4.15-Beta",
+  "revision": 11,
+  "releaseId": "1.4.15-Beta#11",
+  "publishedAt": "2026-12-10",
+  "downloadUrl": "https://github.com/Jamong1705KR97/TECA-Database-Updates/releases/download/v1.4.15-Beta-Revision-11/TECA-Database-1.4.15-Beta-Revision-11.exe",
+  "sha256": "23b88bfbfa5cf3c1a61e8c345de302554cd421d304e29381b47df27e2c37a5c9",
+  "size": 21281280,
   "notes": [
-    "계정 관리의 등록된 계정 위에서 외부 캘린더 연동을 설정할 수 있습니다.",
-    "발신 PC에서 매일 한국시간 자정에 인수인계의 최종 내용을 확인해 추가·변경·취소 초대를 보냅니다.",
-    "수신 주소, 본인 또는 전체 일정, 일정 유형을 선택하고 시험 일정과 전송 상태를 확인할 수 있습니다."
+    "복수 병풀 시험번호의 누락 연동을 정상화했습니다. 정확히 식별된 시험번호를 추가하고 기존 값과 충돌·중복은 보호합니다.",
+    "신규 G용해 시료의 희석배수 기본값을 5, 표준품 Area 기본값을 771로 지정했습니다. 기존 LC 데이터와 다른 공정의 기본값은 유지합니다."
   ]
 }
