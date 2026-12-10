@@ -3,14 +3,14 @@
   "enabled": true,
   "channel": "beta",
   "version": "1.4.15-Beta",
-  "revision": 11,
-  "releaseId": "1.4.15-Beta#11",
-  "publishedAt": "2026-12-10",
-  "downloadUrl": "https://github.com/Jamong1705KR97/TECA-Database-Updates/releases/download/v1.4.15-Beta-Revision-11/TECA-Database-1.4.15-Beta-Revision-11.exe",
-  "sha256": "23b88bfbfa5cf3c1a61e8c345de302554cd421d304e29381b47df27e2c37a5c9",
-  "size": 21281280,
+  "revision": 12,
+  "releaseId": "1.4.15-Beta#12",
+  "publishedAt": "2026-12-11",
+  "downloadUrl": "https://github.com/Jamong1705KR97/TECA-Database-Updates/releases/download/v1.4.15-Beta-Revision-12/TECA-Database-1.4.15-Beta-Revision-12.exe",
+  "sha256": "a3fa255adad53db3e7902a67e1c1f32236e795c6d63900618aed0cc443420a35",
+  "size": 21282304,
   "notes": [
-    "복수 병풀 시험번호의 누락 연동을 정상화했습니다. 정확히 식별된 시험번호를 추가하고 기존 값과 충돌·중복은 보호합니다.",
-    "신규 G용해 시료의 희석배수 기본값을 5, 표준품 Area 기본값을 771로 지정했습니다. 기존 LC 데이터와 다른 공정의 기본값은 유지합니다."
+    "집진기 Lot을 집진기잔사(예: 26집진기잔사1)로 변경하고, 여액잔사·케잌잔사·집진기잔사를 잔사로 묶어 조회합니다. 기존 Lot 데이터와 투입 기록의 연결 및 고유 색상을 유지합니다.",
+    "인수인계와 메일 일정표는 집진기잔사 제조번호만 해당 배지로 인식합니다. 확인된 과거 제조번호는 기존 백업·검증 절차에 따라 변경하고, 일반 집진기 파우더·설비 문구는 그대로 유지합니다."
   ]
 }
