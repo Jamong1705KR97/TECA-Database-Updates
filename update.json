@@ -3,14 +3,14 @@
   "enabled": true,
   "channel": "beta",
   "version": "1.4.16-Beta",
-  "revision": 0,
-  "releaseId": "1.4.16-Beta#0",
+  "revision": 1,
+  "releaseId": "1.4.16-Beta#1",
   "publishedAt": "2026-12-17",
   "downloadUrl": "https://github.com/Jamong1705KR97/TECA-Database-Updates/releases/download/v1.4.16-Beta/TECA-Database-1.4.16-Beta.exe",
-  "sha256": "5cc8b11e465543a6701af32f1e4e1342a424bb3be24e88b976429c645f005273",
+  "sha256": "e4374c0be1721a76a46bb779bb22fc481354fa502f4d3e09853eccb9579f47e3",
   "size": 21282304,
   "notes": [
-    "생산기록조회 공정별 정렬에서 비고를 클릭해 새로 입력하거나 수정할 수 있습니다. Lot 상세의 같은 공정 비고에 저장됩니다.",
-    "추출 2개, 탈색 3개, 2차 농축 2개, 가수분해 8개 항목을 Lot 상세의 ‘안쓰는 값’으로 옮겼습니다. 기존 기록은 그대로 유지됩니다."
+    "생산기록조회 → 공정별 정렬 → 전체 항목에서도 표 하단에서 전체 Lot 또는 현재 페이지를 Excel로 출력할 수 있습니다. 보고용 항목과 같은 양식에 공정별 비고도 포함됩니다.",
+    "프로그램 정보에서 1.4.15의 업데이트 이력을 주요 기능별로 요약했습니다."
   ]
 }
