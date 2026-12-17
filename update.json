@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "enabled": true,
   "channel": "beta",
-  "version": "1.4.15-Beta",
-  "revision": 12,
-  "releaseId": "1.4.15-Beta#12",
-  "publishedAt": "2026-12-11",
-  "downloadUrl": "https://github.com/Jamong1705KR97/TECA-Database-Updates/releases/download/v1.4.15-Beta-Revision-12/TECA-Database-1.4.15-Beta-Revision-12.exe",
-  "sha256": "a3fa255adad53db3e7902a67e1c1f32236e795c6d63900618aed0cc443420a35",
+  "version": "1.4.16-Beta",
+  "revision": 0,
+  "releaseId": "1.4.16-Beta#0",
+  "publishedAt": "2026-12-17",
+  "downloadUrl": "https://github.com/Jamong1705KR97/TECA-Database-Updates/releases/download/v1.4.16-Beta/TECA-Database-1.4.16-Beta.exe",
+  "sha256": "5cc8b11e465543a6701af32f1e4e1342a424bb3be24e88b976429c645f005273",
   "size": 21282304,
   "notes": [
-    "집진기 Lot을 집진기잔사(예: 26집진기잔사1)로 변경하고, 여액잔사·케잌잔사·집진기잔사를 잔사로 묶어 조회합니다. 기존 Lot 데이터와 투입 기록의 연결 및 고유 색상을 유지합니다.",
-    "인수인계와 메일 일정표는 집진기잔사 제조번호만 해당 배지로 인식합니다. 확인된 과거 제조번호는 기존 백업·검증 절차에 따라 변경하고, 일반 집진기 파우더·설비 문구는 그대로 유지합니다."
+    "생산기록조회 공정별 정렬에서 비고를 클릭해 새로 입력하거나 수정할 수 있습니다. Lot 상세의 같은 공정 비고에 저장됩니다.",
+    "추출 2개, 탈색 3개, 2차 농축 2개, 가수분해 8개 항목을 Lot 상세의 ‘안쓰는 값’으로 옮겼습니다. 기존 기록은 그대로 유지됩니다."
   ]
 }
