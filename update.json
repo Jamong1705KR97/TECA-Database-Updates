@@ -3,15 +3,13 @@
   "enabled": true,
   "channel": "beta",
   "version": "1.4.17-Beta",
-  "revision": 0,
-  "releaseId": "1.4.17-Beta#0",
+  "revision": 1,
+  "releaseId": "1.4.17-Beta#1",
   "publishedAt": "2026-12-29",
   "downloadUrl": "https://github.com/Jamong1705KR97/TECA-Database-Updates/releases/download/v1.4.17-Beta/TECA-Database-1.4.17-Beta.exe",
-  "sha256": "b0d35b9a00c8ec0f5f90c9009696698c1f84dce98ecc42026676c8e254eb7721",
+  "sha256": "059c614290aff307607e6c86b95d8ce1d95626ae6fee5d71dc54ee26c0b232b6",
   "size": 21282304,
   "notes": [
-    "생산기록조회에서 보고용 항목을 공정 리뷰 순서로 정리했습니다. 원료정보에는 제조처와 무게만 표시하며 추출액 함량은 유지합니다.",
-    "보고용과 전체 항목 Excel에 공정 리뷰 양식을 적용했습니다. 가로로 Lot을 나열하고 세로로 공정과 항목을 배치합니다.",
-    "전체 항목은 기존 항목과 원료의 시험번호, 함량을 유지합니다. 전체 Lot과 현재 페이지 중에서 출력 범위를 선택할 수 있습니다."
+    "생산기록조회 공정별 정렬의 보고용 화면과 Excel에서 원료별 제조처, 시험번호, 총함량(%), 풀무게를 순서대로 표시합니다. 원료의 M/S, A/S, M/A, A/A 세부 함량만 제외합니다."
   ]
 }
